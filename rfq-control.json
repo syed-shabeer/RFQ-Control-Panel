@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "schema_version": 1,
+    "application": "RFQ Comparison Tool",
+    "enabled": true,
+    "message": "RFQ Comparison Tool is available.",
+    "revision": 1,
+    "issued_at": "2026-12-04T07:48:28Z",
+    "expires_at": "2027-02-02T07:48:28Z",
+    "offline_grace_s": 14400
+  },
+  "kid": "k1",
+  "signature": "FYWM58Iyf5ghnV2ZQ+pJSt21hOB3ZxeZcF4EnTfey28A6a2+s6VSVTh/d/RR3R8bskjm8+9B256+h+oH4qxrAA=="
+}
