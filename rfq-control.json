@@ -2,7 +2,7 @@
   "payload": {
     "schema_version": 1,
     "application": "RFQ Comparison Tool",
-    "enabled": false,
+    "enabled": true,
     "message": "RFQ Comparison Tool is available.",
     "revision": 1,
     "issued_at": "2026-12-04T07:48:28Z",
